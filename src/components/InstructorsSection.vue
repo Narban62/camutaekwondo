@@ -50,7 +50,7 @@ function handleTabKeydown(event: KeyboardEvent) {
                                 <p>{{ coach.role }}</p>
                                 <h3>{{ coach.name }}</h3>
                             </div>
-                            <span class="dan-badge">DAN<br /><b>{{ coach.dan }}</b></span>
+                            <span class="dan-badge"><br /><b>{{ coach.dan }}</b></span>
                         </div>
                         <dl>
                             <div>

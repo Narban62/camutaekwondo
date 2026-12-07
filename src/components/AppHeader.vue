@@ -13,7 +13,7 @@
      <header class="site-header">
         <a class="brand" href="#inicio" aria-label="CAMU, inicio">
             <img class="brand-logo" :src="logo" alt="CAMU Taekwondo">
-            <span>CAMU<small>TAEKWONDO</small></span>
+            <span>CAMU<small></small></span>
             </a><button class="menu-toggle" type="button" :aria-expanded="open" :aria-label="open ? 'Cerrar menú' : 'Abrir menú'"
             @click="open = !open"><span></span><span></span></button>
         <nav :class="['main-nav', { 'is-open': open }]" aria-label="Navegación principal"><a v-for="link in links"

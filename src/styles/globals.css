@@ -1079,17 +1079,16 @@ textarea:focus-visible {
 }
 
 .dan-badge {
-    width: 43px;
-    height: 43px;
-    border: 1px solid var(--accent);
+    width: 60px;
+    height: 60px;
+    border: 1.5px solid var(--accent);
     border-radius: 50%;
     display: grid;
     place-content: center;
     text-align: center;
     color: var(--accent);
-    font-size: 7px;
-    line-height: 1.05;
-    letter-spacing: .1em
+    font-size: 1px;
+    letter-spacing: .05em
 }
 
 .dan-badge b {
